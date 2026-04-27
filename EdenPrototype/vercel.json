@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "name": "eden-prototype",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "github": {
+    "silent": true
+  }
+}
